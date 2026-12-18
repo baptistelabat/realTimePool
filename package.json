@@ -19,9 +19,9 @@
     "test": "node --test"
   },
   "dependencies": {
-    "chart.js": "^4.6.1",
+    "chart.js": "^4.6.3",
     "express": "^5.3.0",
-    "helmet": "^8.3.0",
+    "helmet": "^9.0.0",
     "qrcode": "^1.5.4",
     "socket.io": "^4.8.4"
   },
